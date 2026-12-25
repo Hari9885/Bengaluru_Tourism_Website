@@ -1,4 +1,6 @@
-# 🌿 Bengaluru Tourism Website
+# AICTE Activity Number 4 – Tourism Promotion: Innovative Approaches
+
+[🌐 Visit the Bengaluru Tourism Website](https://bengaluru-tourism-website-aicte.netlify.app/)
 
 > A clean, responsive static tourism website showcasing the history, nature, culture, religion, commerce, and administrative landmarks of Bengaluru, Karnataka.
 
